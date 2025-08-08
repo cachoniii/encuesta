@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Encuesta Vocacional</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+   .fondo{ width: 800px;
+    margin: 0 auto;
+    background-color: rgb(252, 197, 223);
+    margin-top: 160px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;}
+
+    .titulo
+    {
+        text-align: center;
+    }
+    .badi {
+        background-image: url(https://external-preview.redd.it/wallpapers-from-studio-choom-performance-cleaned-stills-v0-UQSpZt0pFL7idVnCKkb4sllSUlNYdvoiY3Z8RMd5gnc.jpg?width=640&crop=smart&auto=webp&s=33677ad597eb5628b8057fbf6f57e02f4a0a03db);
+    }
+</style>
+</head>
+<body class="badi">
+<h1 class="titulo">Encuesta de Intereses Vocacionales</h1>
+<div class="fondo">
+<form action="resultados.php" method="POST">
+<!-- Tipo RADIO -->
+<h3>1. ¿Qué tan interesado estás en el arte?</h3>
+<label><input type="radio" name="arte" value="1"> Poco</label><br>
+<label><input type="radio" name="arte" value="2"> Algo</label><br>
+<label><input type="radio" name="arte" value="3"> Mucho</label><br>
+<h3>2. ¿Qué tan interesado estás en la ciencia?</h3>
+<label><input type="radio" name="ciencia" value="1"> Poco</label><br>
+<label><input type="radio" name="ciencia" value="2"> Algo</label><br>
+<label><input type="radio" name="ciencia" value="3"> Mucho</label><br>
+<h3>3. ¿Qué tan interesado estás en la tecnología?</h3>
+<label><input type="radio" name="tecno" value="1"> Poco</label><br>
+<label><input type="radio" name="tecno" value="2"> Algo</label><br>
+<label><input type="radio" name="tecno" value="3"> Mucho</label><br>
+<h3>4. ¿Qué tan interesado estás en las fuerzas armadas?</h3>
+<label><input type="radio" name="armada" value="1"> Poco</label><br>
+<label><input type="radio" name="armada" value="2"> Algo</label><br>
+<label><input type="radio" name="armada" value="3"> Mucho</label><br>
+<h3>4. ¿Qué tan interesado estás en la pedagogía?</h3>
+<label><input type="radio" name="profe" value="1"> Poco</label><br>
+<label><input type="radio" name="profe" value="2"> Algo</label><br>
+<label><input type="radio" name="profe" value="3"> Mucho</label><br>
+<!-- Tipo RANGE -->
+<h3>5. Nivel de interés en la ingeniería</h3>
+<input type="range" name="inge" min="0" max="10" value="5">
+<br>
+<h3>6. Nivel de interés en los deportes</h3>
+<input type="range" name="deporte" min="0" max="10" value="5">
+<br><br>
+
+
+
+<input type="submit" value="Ver Resultados">
+</form>
+</div>
+</body>
+</html>
